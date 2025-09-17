@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Invoker Game</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <h1>Invoker Game</h1>
+  <img id="game-title-img" src="images_global/title.png" alt="Invoker Game Title">
+
+
+  <div class="slots">
+    <div class="slot" id="s1"><span class="slot-label"></span></div>
+    <div class="slot" id="s2"><span class="slot-label"></span></div>
+    <div class="slot" id="s3"><span class="slot-label"></span></div>
+    <div class="slot history-slot" id="history1"></div>
+    <div class="slot history-slot" id="history2"></div>
+    <div class="slot invoke-slot" id="invoke-slot"><span class="slot-label">R</span></div>
+    <audio id="invoke-sound" src="soundsSkills/Invoke.mp3" preload="auto"></audio>
+  </div>
+
+  <div class="legend">
+    <h2>S P E L L S</h2>
+    <div id="spell-list"></div>
+  </div>
+
+
+  <div class="result" id="result">Use Q, W, E para selecionar orbes e R para invocar</div>
+
+  <div class="instructions">
+    Aperte:
+    Q = Quas <img class="icon" src="images_standardSkills/quas.png" alt="Quas"> |
+    W = Wex <img class="icon" src="images_standardSkills/wex.png" alt="Wex"> |
+    E = Exort <img class="icon" src="images_standardSkills/exort.png" alt="Exort"> |
+    R = Invoke <img class="icon" src="images_standardSkills/invoke.png" alt="Invoke">
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
